@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PDV - Frente de Caixa</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-        body { background-color: #f4f6f9; }
-        .caixa-header { background: #1e293b; color: white; padding: 15px 25px; }
-        .total-box { background: #0f172a; color: #38bdf8; border-radius: 10px; padding: 20px; }
-        .cupom-lista { max-height: 420px; overflow-y: auto; }
-    </style>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PDV - Frente de Caixa</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/cores.css" rel="stylesheet">
+</head>
 </head>
 <body>
 

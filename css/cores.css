@@ -1,0 +1,170 @@
+:root {
+    /* Cores Principais (Menu Lateral, Botões Principais, Destaques) */
+    --cor-primaria: #059669;           /* Verde esmeralda */
+    --cor-primaria-escura: #047857;    /* Hover / Gradiente */
+    --cor-primaria-clara: #d1fae5;     /* Fundo suave */
+
+    /* Cores Secundárias / Estados */
+    --cor-sucesso: #16a34a;            /* Botões de finalizar, badges ativos */
+    --cor-sucesso-escura: #15803d;
+    --cor-perigo: #dc2626;             /* Botões de excluir/cancelar, alertas */
+    --cor-perigo-escura: #b91c1c;
+    --cor-aviso: #d97706;              /* Estoque baixo, alertas */
+    --cor-info: #0284c7;               /* Informações */
+
+    /* Fundos e Superfícies */
+    --cor-fundo-pagina: #f1f5f9;       /* Fundo geral das telas */
+    --cor-fundo-card: #ffffff;         /* Fundo dos cards e topbar */
+    --cor-fundo-tabela-head: #f8fafc;  /* Cabeçalho das tabelas */
+
+    /* Textos */
+    --cor-texto-principal: #1e293b;
+    --cor-texto-suave: #64748b;
+    --cor-texto-sidebar: #ffffff;
+
+    /* Específicos da Tela PDV (Frente de Caixa) */
+    --pdv-header-bg: #1e293b;
+    --pdv-header-texto: #ffffff;
+    --pdv-total-bg: #0f172a;
+    --pdv-total-valor: #38bdf8;
+    --pdv-tabela-head-bg: #1e293b;
+    --pdv-tabela-head-texto: #ffffff;
+}
+
+/* ==========================================================================
+   APLICAÇÃO DAS CORES NAS PÁGINAS (SB ADMIN 2 + BOOTSTRAP + PDV)
+   ========================================================================== */
+
+/* Fundo Geral e Tipografia */
+body,
+#content-wrapper {
+    background-color: var(--cor-fundo-pagina) !important;
+    color: var(--cor-texto-principal);
+}
+
+.topbar,
+.card,
+.sticky-footer {
+    background-color: var(--cor-fundo-card) !important;
+}
+
+.card-header {
+    background-color: var(--cor-fundo-tabela-head) !important;
+}
+
+/* Menu Lateral (Sidebar) */
+.bg-gradient-primary,
+.sidebar {
+    background-color: var(--cor-primaria) !important;
+    background-image: linear-gradient(180deg, var(--cor-primaria) 10%, var(--cor-primaria-escura) 100%) !important;
+}
+
+.sidebar .nav-item .nav-link,
+.sidebar .sidebar-brand {
+    color: var(--cor-texto-sidebar) !important;
+}
+
+/* Textos e Bordas de Destaque */
+.text-primary {
+    color: var(--cor-primaria) !important;
+}
+
+.border-left-primary {
+    border-left-color: var(--cor-primaria) !important;
+}
+
+.border-left-success {
+    border-left-color: var(--cor-sucesso) !important;
+}
+
+.border-left-warning {
+    border-left-color: var(--cor-aviso) !important;
+}
+
+.border-left-danger {
+    border-left-color: var(--cor-perigo) !important;
+}
+
+.border-left-info {
+    border-left-color: var(--cor-info) !important;
+}
+
+/* Botões */
+.btn-primary {
+    background-color: var(--cor-primaria) !important;
+    border-color: var(--cor-primaria) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--cor-primaria-escura) !important;
+    border-color: var(--cor-primaria-escura) !important;
+}
+
+.btn-success {
+    background-color: var(--cor-sucesso) !important;
+    border-color: var(--cor-sucesso) !important;
+}
+
+.btn-success:hover {
+    background-color: var(--cor-sucesso-escura) !important;
+    border-color: var(--cor-sucesso-escura) !important;
+}
+
+.btn-danger {
+    background-color: var(--cor-perigo) !important;
+    border-color: var(--cor-perigo) !important;
+}
+
+.btn-danger:hover {
+    background-color: var(--cor-perigo-escura) !important;
+    border-color: var(--cor-perigo-escura) !important;
+}
+
+.btn-outline-danger {
+    color: var(--cor-perigo) !important;
+    border-color: var(--cor-perigo) !important;
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--cor-perigo) !important;
+    color: #ffffff !important;
+}
+
+/* Badges */
+.badge-success, .bg-success {
+    background-color: var(--cor-sucesso) !important;
+}
+
+.badge-danger, .bg-danger {
+    background-color: var(--cor-perigo) !important;
+}
+
+.badge-warning, .bg-warning {
+    background-color: var(--cor-aviso) !important;
+}
+
+/* Estilos Específicos do PDV (Frente de Caixa) */
+.caixa-header {
+    background-color: var(--pdv-header-bg) !important;
+    color: var(--pdv-header-texto) !important;
+    padding: 15px 25px;
+}
+
+.total-box {
+    background-color: var(--pdv-total-bg) !important;
+    color: var(--pdv-total-valor) !important;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.cupom-lista {
+    max-height: 420px;
+    overflow-y: auto;
+}
+
+.cupom-lista .table-dark th {
+    background-color: var(--pdv-tabela-head-bg) !important;
+    color: var(--pdv-tabela-head-texto) !important;
+    border-color: var(--pdv-tabela-head-bg) !important;
+}
