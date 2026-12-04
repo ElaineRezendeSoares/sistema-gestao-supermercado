@@ -43,10 +43,24 @@
             </a>
         </li>
 
+        <li class="nav-item">
+            <a class="nav-link" href="clientes.php">
+                <i class="fas fa-fw fa-users"></i>
+                <span>Clientes</span>
+            </a>
+        </li>
+
         <li class="nav-item active">
             <a class="nav-link" href="fornecedores.php">
                 <i class="fas fa-fw fa-truck"></i>
                 <span>Fornecedores</span>
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="vendas.php">
+                <i class="fas fa-fw fa-shopping-cart"></i>
+                <span>Vendas (PDV)</span>
             </a>
         </li>
 

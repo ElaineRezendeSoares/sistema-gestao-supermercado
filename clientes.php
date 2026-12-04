@@ -171,6 +171,8 @@ $totalComEmail = count(array_filter($_SESSION['clientes_demo'], static fn($c) =>
         <div class="sidebar-heading">Gerenciamento</div>
         <li class="nav-item"><a class="nav-link" href="produtos.php"><i class="fas fa-fw fa-box"></i><span>Produtos</span></a></li>
         <li class="nav-item active"><a class="nav-link" href="clientes.php"><i class="fas fa-fw fa-users"></i><span>Clientes</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="fornecedores.php"><i class="fas fa-fw fa-truck"></i><span>Fornecedores</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="vendas.php"><i class="fas fa-fw fa-shopping-cart"></i><span>Vendas (PDV)</span></a></li>
         <hr class="sidebar-divider d-none d-md-block">
         <div class="text-center d-none d-md-inline"><button class="rounded-circle border-0" id="sidebarToggle"></button></div>
     </ul>
