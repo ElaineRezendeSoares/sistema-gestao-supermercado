@@ -21,7 +21,7 @@
     <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
         <a class="sidebar-brand d-flex align-items-center justify-content-center" href="produtos.php">
             <div class="sidebar-brand-icon"><i class="fas fa-boxes"></i></div>
-            <div class="sidebar-brand-text mx-3">Controle <sup>Estoque</sup></div>
+            <div class="sidebar-brand-text mx-3">Sistema <sup>Supermercado</sup></div>
         </a>
 
         <hr class="sidebar-divider my-0">

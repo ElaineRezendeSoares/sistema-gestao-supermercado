@@ -72,14 +72,14 @@ if ($termo !== '') {
 }
 $sql .= ' ORDER BY nome ASC';
 
-$stmt = $pdo->prepare($sql);
+/*$stmt = $pdo->prepare($sql);
 $stmt->execute($params);
 $produtos = $stmt->fetchAll();
 
 $totalProdutos = (int)$pdo->query('SELECT COUNT(*) FROM produtos')->fetchColumn();
 $totalUnidades = (int)$pdo->query('SELECT COALESCE(SUM(estoque), 0) FROM produtos')->fetchColumn();
 $estoqueBaixo = (int)$pdo->query('SELECT COUNT(*) FROM produtos WHERE estoque BETWEEN 1 AND 5')->fetchColumn();
-$estoqueZerado = (int)$pdo->query('SELECT COUNT(*) FROM produtos WHERE estoque = 0')->fetchColumn();
+$estoqueZerado = (int)$pdo->query('SELECT COUNT(*) FROM produtos WHERE estoque = 0')->fetchColumn();*/
 ?>
 <!DOCTYPE html>
 <html lang="pt-br">
@@ -102,7 +102,7 @@ $estoqueZerado = (int)$pdo->query('SELECT COUNT(*) FROM produtos WHERE estoque =
     <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
         <a class="sidebar-brand d-flex align-items-center justify-content-center" href="produtos.php">
             <div class="sidebar-brand-icon"><i class="fas fa-boxes"></i></div>
-            <div class="sidebar-brand-text mx-3">Controle <sup>Estoque</sup></div>
+            <div class="sidebar-brand-text mx-3">Sistema <sup>Supermercado</sup></div>
         </a>
 
         <hr class="sidebar-divider my-0">
@@ -241,7 +241,7 @@ $estoqueZerado = (int)$pdo->query('SELECT COUNT(*) FROM produtos WHERE estoque =
                             <div class="form-row">
                                 <div class="form-group col-md-5">
                                     <label for="nome">Nome do produto</label>
-                                    <input type="text" class="form-control" id="nome" name="nome" maxlength="150" required placeholder="Ex.: Teclado USB">
+                                    <input type="text" class="form-control" id="nome" name="nome" maxlength="150" required placeholder="Ex.: Arroz Bom">
                                 </div>
                                 <div class="form-group col-md-2">
                                     <label for="preco">Preço (R$)</label>

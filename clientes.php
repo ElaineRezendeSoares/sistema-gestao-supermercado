@@ -189,7 +189,7 @@ $totalComEmail = count(array_filter($_SESSION['clientes_demo'], static fn($c) =>
                         <h1 class="h3 mb-0 text-gray-800">Gerenciamento de Clientes</h1>
                         <p class="mb-0 text-muted">Cadastre, consulte e mantenha os dados dos clientes do supermercado.</p>
                     </div>
-                    <span class="badge badge-warning mt-2 mt-sm-0"><i class="fas fa-flask mr-1"></i> Modo de demonstração</span>
+                    
                 </div>
 
                 <?php if ($erro): ?>

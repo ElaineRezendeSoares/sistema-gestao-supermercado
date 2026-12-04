@@ -160,7 +160,7 @@
                                 <div class="form-group col-md-6">
                                     <label for="selectProduto">Produto (Nome / Código de barras)</label>
                                     <select class="form-control" id="selectProduto" required>
-                                        <option value="">Selecione um produto...</option>
+                                        <option value="">Selecione um produto ou bipe</option>
                                     </select>
                                 </div>
                                 <div class="form-group col-md-2">
@@ -309,7 +309,7 @@ function mostrarAlerta(mensagem, tipo = 'success') {
 function carregarSelectProdutos() {
     const select = document.getElementById('selectProduto');
     const valorSelecionado = select.value;
-    select.innerHTML = '<option value="">Selecione um produto...</option>';
+    select.innerHTML = '<option value="">Selecione um produto ou bipe</option>';
 
     produtosMock.forEach(prod => {
         // Calcula estoque disponível descontando o que já está no carrinho
